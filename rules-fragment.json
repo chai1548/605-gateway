@@ -1,0 +1,15 @@
+{
+  "rules": {
+    "config": {
+      "appwrite_stores": {
+        ".read": false,
+        ".write": false
+      }
+    },
+    "media605_gateway": {
+      ".read": "auth != null",
+      ".write": "auth != null && auth.uid === 'clJpitqYBcRDKF1ZjauhsB9Xf5T2'",
+      ".validate": "newData.isString() && newData.val().matches(/^https:\\/\\/[a-z0-9.-]+[.][a-z]{2,63}$/)"
+    }
+  }
+}
